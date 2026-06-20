@@ -1,7 +1,11 @@
 # LLM Wiki
 
-A personal knowledge base maintained by Claude Code.
-Based on Andrej Karpathy's LLM Wiki pattern.
+A personal, interlinked knowledge base maintained by Claude Code, built from
+source documents the human curates. Based on Andrej Karpathy's LLM Wiki pattern.
+
+Claude reads each source, distills it into linked wiki pages, cites every claim
+back to its origin, and keeps an index and change log so knowledge accumulates
+and stays navigable over time.
 
 ## Purpose
 
@@ -9,7 +13,10 @@ This wiki is a structured, interlinked knowledge base for <DESCRIBE THE TOPIC OR
 
 <Add a few sentences about your goal, context, constraints, and what you want to learn or track.>
 
-Claude maintains the wiki. The human curates sources, asks questions, and guides the analysis.
+Roles:
+
+- **Claude** maintains the wiki -- ingests sources, writes and links pages, keeps the index and log current.
+- **The human** curates sources, asks questions, and guides the analysis.
 
 ## Folder structure
 
